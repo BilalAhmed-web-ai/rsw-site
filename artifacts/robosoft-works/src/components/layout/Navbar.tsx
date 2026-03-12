@@ -49,7 +49,7 @@ export function Navbar() {
             <img
               src={logo}
               alt="RoboSoft Works"
-              className="h-16 w-auto object-contain drop-shadow-[0_0_12px_rgba(119,21,122,0.6)] group-hover:scale-105 transition-transform duration-300 brightness-125"
+              className="h-20 w-auto object-contain drop-shadow-[0_0_18px_rgba(119,21,122,0.8)] group-hover:scale-105 transition-transform duration-300 brightness-150 contrast-110"
             />
           </Link>
 
