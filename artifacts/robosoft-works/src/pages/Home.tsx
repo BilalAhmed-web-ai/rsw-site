@@ -101,7 +101,7 @@ export default function Home() {
                   <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
                 ))}
               </div>
-              <span className="text-sm text-muted-foreground">Trusted by <span className="font-semibold text-foreground">150+ companies</span></span>
+              <span className="text-sm text-muted-foreground">Trusted by <span className="font-semibold text-foreground">100+ companies</span></span>
             </div>
           </motion.div>
 
@@ -140,10 +140,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
-              { label: "Years Experience", value: "10+", icon: TrendingUp },
-              { label: "Projects Delivered", value: "150+", icon: Zap },
+              { label: "Founded", value: "2024", icon: TrendingUp },
+              { label: "Projects Delivered", value: "100+", icon: Zap },
               { label: "Client Satisfaction", value: "99%", icon: Star },
-              { label: "Team Experts", value: "40+", icon: Users },
+              { label: "Team Experts", value: "12+", icon: Users },
             ].map((stat, i) => (
               <motion.div
                 key={i}

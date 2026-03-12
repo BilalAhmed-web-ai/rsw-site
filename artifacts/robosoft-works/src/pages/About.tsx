@@ -104,10 +104,10 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             {[
-              { value: "2014", label: "Founded" },
-              { value: "150+", label: "Projects Shipped" },
-              { value: "40+", label: "Team Members" },
-              { value: "18", label: "Countries Served" },
+              { value: "2024", label: "Founded" },
+              { value: "100+", label: "Projects Shipped" },
+              { value: "12", label: "Team Members" },
+              { value: "7", label: "Countries Served" },
             ].map((stat, i) => (
               <motion.div
                 key={i}

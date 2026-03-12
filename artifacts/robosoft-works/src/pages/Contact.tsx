@@ -45,8 +45,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-bold text-lg mb-1">Email Us</h4>
-                    <p className="text-muted-foreground">hello@robosoftworks.com</p>
-                    <p className="text-muted-foreground">support@robosoftworks.com</p>
+                    <a href="mailto:robosoftworks.iot@gmail.com" className="text-muted-foreground hover:text-primary transition-colors block">robosoftworks.iot@gmail.com</a>
                   </div>
                 </div>
 
@@ -56,8 +55,8 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-bold text-lg mb-1">Call Us</h4>
-                    <p className="text-muted-foreground">+1 (555) 123-4567</p>
-                    <p className="text-sm text-muted-foreground mt-1">Mon-Fri, 9am-6pm PST</p>
+                    <a href="tel:+923390001381" className="text-muted-foreground hover:text-primary transition-colors block">+92 339 000 1381</a>
+                    <p className="text-sm text-muted-foreground mt-1">Mon–Sat, 9am–6pm PKT</p>
                   </div>
                 </div>
 
@@ -68,8 +67,8 @@ export default function Contact() {
                   <div>
                     <h4 className="font-bold text-lg mb-1">Visit Us</h4>
                     <p className="text-muted-foreground">
-                      120 Tech Boulevard, Suite 400<br/>
-                      San Francisco, CA 94105
+                      Office No. 04, Galaxy Arcade,<br/>
+                      G-11 Markaz, Islamabad, Pakistan
                     </p>
                   </div>
                 </div>

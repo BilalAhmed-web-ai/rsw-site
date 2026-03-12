@@ -55,9 +55,17 @@ export function Footer() {
           <div>
             <h4 className="font-display font-semibold mb-6">Contact</h4>
             <ul className="space-y-4 text-sm text-muted-foreground">
-              <li>hello@robosoftworks.com</li>
-              <li>+1 (555) 123-4567</li>
-              <li>120 Tech Boulevard<br/>San Francisco, CA 94105</li>
+              <li>
+                <a href="mailto:robosoftworks.iot@gmail.com" className="hover:text-primary transition-colors">
+                  robosoftworks.iot@gmail.com
+                </a>
+              </li>
+              <li>
+                <a href="tel:+923390001381" className="hover:text-primary transition-colors">
+                  +92 339 000 1381
+                </a>
+              </li>
+              <li>Office No. 04, Galaxy Arcade,<br/>G-11 Markaz, Islamabad, Pakistan</li>
             </ul>
           </div>
 
@@ -68,8 +76,8 @@ export function Footer() {
             © {new Date().getFullYear()} RoboSoft Works. All rights reserved.
           </p>
           <div className="flex gap-6 text-sm text-muted-foreground">
-            <a href="#" className="hover:text-primary transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-primary transition-colors">Terms of Service</a>
+            <Link href="/privacy-policy" className="hover:text-primary transition-colors">Privacy Policy</Link>
+            <Link href="/terms-of-service" className="hover:text-primary transition-colors">Terms of Service</Link>
           </div>
         </div>
       </div>
