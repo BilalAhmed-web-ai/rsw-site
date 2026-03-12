@@ -13,6 +13,7 @@ const links = [
   { href: "/process", label: "Process" },
   { href: "/about", label: "About" },
   { href: "/blog", label: "Insights" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export function Navbar() {
