@@ -1,5 +1,6 @@
 import { Link } from "wouter";
-import { Code2, Twitter, Linkedin, Github, ArrowRight } from "lucide-react";
+import { Twitter, Linkedin, Github, ArrowRight } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 export function Footer() {
   return (
@@ -8,13 +9,12 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           
           <div className="lg:col-span-1">
-            <Link href="/" className="flex items-center gap-2 group mb-6">
-              <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-                <Code2 className="w-5 h-5 text-white" />
-              </div>
-              <span className="font-display font-bold text-lg tracking-tight">
-                RoboSoft<span className="text-primary">Works</span>
-              </span>
+            <Link href="/" className="flex items-center group mb-6">
+              <img
+                src={logo}
+                alt="RoboSoft Works"
+                className="h-14 w-auto object-contain drop-shadow-lg group-hover:scale-105 transition-transform duration-300"
+              />
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed mb-6">
               Empowering businesses through cutting-edge software solutions, AI integrations, and digital transformation strategies.
