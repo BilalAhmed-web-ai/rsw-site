@@ -13,7 +13,7 @@ export function Footer() {
               <img
                 src={logo}
                 alt="RoboSoft Works"
-                className="h-14 w-auto object-contain drop-shadow-lg group-hover:scale-105 transition-transform duration-300"
+                className="h-20 w-auto object-contain drop-shadow-[0_0_12px_rgba(119,21,122,0.6)] group-hover:scale-105 transition-transform duration-300 brightness-125"
               />
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed mb-6">
